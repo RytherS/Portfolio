@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { NgIcon, provideIcons } from '@ng-icons/core';
 import { srIcons } from './icons';
 
@@ -7,6 +7,7 @@ import { srIcons } from './icons';
 	templateUrl: './icon.component.html',
 	styleUrl: './icon.component.scss',
 	imports: [NgIcon],
+	changeDetection: ChangeDetectionStrategy.Eager,
 	viewProviders: [provideIcons(srIcons)],
 })
 export class IconComponent {

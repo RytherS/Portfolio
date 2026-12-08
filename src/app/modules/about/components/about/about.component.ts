@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import {
 	ContentCardComponent,
 	HighlightComponent,
@@ -10,6 +10,7 @@ import { MediaConfiguration } from '@modules/shared/models';
 	selector: 'sr-about',
 	templateUrl: './about.component.html',
 	styleUrls: ['./about.component.scss'],
+	changeDetection: ChangeDetectionStrategy.Eager,
 	imports: [ContentCardComponent, HighlightComponent],
 })
 export class AboutComponent extends ResponsiveComponent {

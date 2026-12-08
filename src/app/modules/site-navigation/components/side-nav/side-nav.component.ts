@@ -1,4 +1,4 @@
-import { Component, ElementRef, ViewChild } from '@angular/core';
+import { Component, ElementRef, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { IconButtonComponent, IconComponent } from '@modules/shared/components';
 import { CommonModule } from '@angular/common';
 import { BaseNavigationComponent } from '../base-navigation-component';
@@ -7,6 +7,7 @@ import { BaseNavigationComponent } from '../base-navigation-component';
 	selector: 'sr-side-nav',
 	imports: [IconButtonComponent, IconComponent, CommonModule],
 	templateUrl: './side-nav.component.html',
+	changeDetection: ChangeDetectionStrategy.Eager,
 	styleUrls: ['./side-nav.component.scss', '../_shared-nav-styling.scss'],
 })
 export class SideNavComponent extends BaseNavigationComponent {
