@@ -1,0 +1,1 @@
+import{S as zd,f as Ri,s as ma}from"./main-6B4YPX2D.js";var r=[{path:``,loadComponent:()=>import(`./chunk-CEd0lVHd.js`).then(t=>t.ContactComponent)}];var m=(()=>{class t{static{this.ɵfac=function(n){return new(n||t)}}static{this.ɵmod=zd({type:t})}static{this.ɵinj=Ri({imports:[ma.forChild(r),ma]})}}return t})();export{m as ContactRoutingModule};

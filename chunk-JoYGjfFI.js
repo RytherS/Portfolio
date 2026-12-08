@@ -1,0 +1,1 @@
+import{C as zv,b as uf,g as df,u as $y}from"./main-6B4YPX2D.js";var m=(()=>{class e{static{this.ɵfac=function(t){return new(t||e)}}static{this.ɵcmp=$y({type:e,selectors:[[`sr-project-info`]],decls:2,vars:0,template:function(t,p){t&1&&(uf(0,`p`),zv(1,`project-info works!`),df())},encapsulation:2,changeDetection:1})}}return e})();export{m as ProjectInfoComponent};
