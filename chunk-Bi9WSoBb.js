@@ -1,1 +1,0 @@
-import{S as zd,f as Ri,s as ma}from"./main-6B4YPX2D.js";var n=[{path:``,loadComponent:()=>import(`./chunk-B2XKIPEC.js`).then(t=>t.ErrorComponent)}];var u=(()=>{class t{static{this.ɵfac=function(i){return new(i||t)}}static{this.ɵmod=zd({type:t})}static{this.ɵinj=Ri({imports:[ma.forChild(n),ma]})}}return t})();export{u as ErrorRoutingModule};

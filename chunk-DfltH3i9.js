@@ -1,0 +1,1 @@
+import{C as zv,b as uf,g as df,u as $y}from"./main-OPZZTWPS.js";var p=(()=>{class e{static{this.ɵfac=function(t){return new(t||e)}}static{this.ɵcmp=$y({type:e,selectors:[[`sr-error`]],decls:2,vars:0,template:function(t,c){t&1&&(uf(0,`p`),zv(1,`error works!`),df())},encapsulation:2,changeDetection:1})}}return e})();export{p as ErrorComponent};

@@ -1,4 +1,4 @@
-import{C as zv,_ as lf,d as Pa,h as cf,i as We,m as Yd,o as Ze,p as Ro,r as V,u as $y,x as ym,y as tg}from"./main-6B4YPX2D.js";var w=(()=>{class a extends V{constructor(){super(...arguments),this.neumontMediaConfig={srcUrl:`assets/images/NeumontUniversity.JPG`,altText:`A historic brick building with large windows viewed from the perspective of
+import{C as zv,_ as lf,d as Pa,h as cf,i as We,m as Yd,o as Ze,p as Ro,r as V,u as $y,x as ym,y as tg}from"./main-OPZZTWPS.js";var w=(()=>{class a extends V{constructor(){super(...arguments),this.neumontMediaConfig={srcUrl:`assets/images/NeumontUniversity.JPG`,altText:`A historic brick building with large windows viewed from the perspective of
             someone looking almost straight up from the sidewalk late at night.
             A cream-colored flag labeled "Neumont" attached to the outside wall just above the first floor 
             waves gently in the breeze.`},this.redwoodMediaConfig={srcUrl:`assets/images/RedwoodHorseRide.jpeg`,altText:`Sebastian sitting quite majestically atop a horse in the lush Redwood Forest in northern California.

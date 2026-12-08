@@ -1,1 +1,0 @@
-import{S as zd,f as Ri,s as ma}from"./main-6B4YPX2D.js";var n=[{path:``,loadComponent:()=>import(`./chunk-JoYGjfFI.js`).then(t=>t.ProjectInfoComponent)}];var f=(()=>{class t{static{this.ɵfac=function(r){return new(r||t)}}static{this.ɵmod=zd({type:t})}static{this.ɵinj=Ri({imports:[ma.forChild(n),ma]})}}return t})();export{f as ProjectInfoRoutingModule};

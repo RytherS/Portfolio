@@ -1,0 +1,1 @@
+import{S as zd,f as Ri,s as ma}from"./main-OPZZTWPS.js";var n=[{path:``,loadComponent:()=>import(`./chunk-cXuYPyCZ.js`).then(t=>t.ProjectsComponent)}];var p=(()=>{class t{static{this.ɵfac=function(r){return new(r||t)}}static{this.ɵmod=zd({type:t})}static{this.ɵinj=Ri({imports:[ma.forChild(n),ma]})}}return t})();export{p as ProjectsRoutingModule};
