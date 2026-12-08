@@ -29,9 +29,8 @@ export class AboutComponent extends ResponsiveComponent {
 
 	motorcycleMediaConfig = <MediaConfiguration>{
 		srcUrl: 'assets/images/Motorcycle.jpg',
-		altText: `Sebastian's dope black motorcycle parked in his driveway with some tools strewn about.
-            A new cargo rack, saddlebag, and improved leather-colored seat have been attached, and it looks
-            ready to go on a camping trip!`,
+		altText: `Sebastian's dope black motorcycle parked in his driveway.
+            The cargo rack and saddlebag are loaded up with camping supplies, and it looks ready to hit the road!`,
 	};
 
 	gameRoomMediaConfig = <MediaConfiguration>{
