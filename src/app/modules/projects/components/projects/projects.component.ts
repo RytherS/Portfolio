@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import {
 	ContentCardComponent,
 	HighlightComponent,
@@ -10,6 +10,7 @@ import { MediaConfiguration } from '@modules/shared/models';
 	selector: 'sr-projects',
 	templateUrl: './projects.component.html',
 	styleUrls: ['./projects.component.scss'],
+	changeDetection: ChangeDetectionStrategy.Eager,
 	imports: [ContentCardComponent, HighlightComponent, ExternalLinkComponent],
 })
 export class ProjectsComponent {

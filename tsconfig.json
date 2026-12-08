@@ -2,18 +2,18 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
-    "baseUrl": "./src",
     "paths": {
       "@core/*": [
-        "app/core/*"
+        "./src/app/core/*"
       ],
       "@modules/*": [
-        "app/modules/*"
+        "./src/app/modules/*"
       ],
       "@global-stylesheets/*": [
-        "global-stylesheets/*"
+        "./src/global-stylesheets/*"
       ]
     },
+    "rootDir": ".",
     "outDir": "./dist/out-tsc",
     "forceConsistentCasingInFileNames": true,
     "esModuleInterop": true,

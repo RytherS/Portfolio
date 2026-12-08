@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import {
 	ContentCardComponent,
 	IconButtonComponent,
@@ -9,6 +9,7 @@ import { MediaConfiguration } from '@modules/shared/models';
 	selector: 'sr-home',
 	templateUrl: './home.component.html',
 	styleUrls: ['./home.component.scss'],
+	changeDetection: ChangeDetectionStrategy.Eager,
 	imports: [ContentCardComponent, IconButtonComponent],
 })
 export class HomeComponent {

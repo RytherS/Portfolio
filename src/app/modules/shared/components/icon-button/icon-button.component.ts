@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { NgTemplateOutlet } from '@angular/common';
 import { IconComponent } from '../icon/icon.component';
 
@@ -6,6 +6,7 @@ import { IconComponent } from '../icon/icon.component';
 	selector: 'sr-icon-button',
 	templateUrl: './icon-button.component.html',
 	styleUrl: './icon-button.component.scss',
+	changeDetection: ChangeDetectionStrategy.Eager,
 	imports: [NgTemplateOutlet, IconComponent],
 })
 export class IconButtonComponent {

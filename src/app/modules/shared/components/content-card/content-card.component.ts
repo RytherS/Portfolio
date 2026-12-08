@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { ResponsiveComponent } from '../responsive/responsive.component';
 import { MediaConfiguration } from '@modules/shared/models';
 
@@ -7,6 +7,7 @@ import { MediaConfiguration } from '@modules/shared/models';
 	selector: 'sr-content-card',
 	imports: [CommonModule],
 	templateUrl: './content-card.component.html',
+	changeDetection: ChangeDetectionStrategy.Eager,
 	styleUrl: './content-card.component.scss',
 })
 export class ContentCardComponent extends ResponsiveComponent {
